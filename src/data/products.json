@@ -1,0 +1,499 @@
+[
+  {
+    "id": 1,
+    "nombre": "Fresa Cremosa",
+    "descripcion": "Clásico batido de fresas frescas con yogur cremoso y un toque de miel.",
+    "descripcionLarga": "Clásico batido de fresas frescas con yogur cremoso y un toque de miel. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 4.5,
+    "destacado": true,
+    "categoria": "Frutales",
+    "tamanoMl": 400,
+    "calorias": 210,
+    "ingredientes": [
+      "Fresa",
+      "Yogur natural",
+      "Miel"
+    ],
+    "vegano": false,
+    "sinLactosa": false,
+    "stock": 12,
+    "imagen": "/images/batido-01.svg"
+  },
+  {
+    "id": 2,
+    "nombre": "Plátano y Avena",
+    "descripcion": "Saciante y energético: plátano maduro, copos de avena y canela.",
+    "descripcionLarga": "Saciante y energético: plátano maduro, copos de avena y canela. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 4.8,
+    "destacado": true,
+    "categoria": "Energéticos",
+    "tamanoMl": 400,
+    "calorias": 260,
+    "ingredientes": [
+      "Plátano",
+      "Avena",
+      "Leche de almendras",
+      "Canela"
+    ],
+    "vegano": true,
+    "sinLactosa": true,
+    "stock": 19,
+    "imagen": "/images/batido-02.svg"
+  },
+  {
+    "id": 3,
+    "nombre": "Verde Detox",
+    "descripcion": "Espinacas, manzana y pepino con limón y jengibre para empezar el día ligero.",
+    "descripcionLarga": "Espinacas, manzana y pepino con limón y jengibre para empezar el día ligero. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 5.2,
+    "destacado": true,
+    "categoria": "Detox",
+    "tamanoMl": 500,
+    "calorias": 120,
+    "ingredientes": [
+      "Espinacas",
+      "Manzana verde",
+      "Pepino",
+      "Limón",
+      "Jengibre"
+    ],
+    "vegano": true,
+    "sinLactosa": true,
+    "stock": 6,
+    "imagen": "/images/batido-03.svg",
+    "precioOferta": 4.5
+  },
+  {
+    "id": 4,
+    "nombre": "Mango Tropical",
+    "descripcion": "Un viaje al trópico con mango, piña y leche de coco.",
+    "descripcionLarga": "Un viaje al trópico con mango, piña y leche de coco. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 5,
+    "destacado": true,
+    "categoria": "Frutales",
+    "tamanoMl": 400,
+    "calorias": 230,
+    "ingredientes": [
+      "Mango",
+      "Piña",
+      "Leche de coco"
+    ],
+    "vegano": true,
+    "sinLactosa": true,
+    "stock": 13,
+    "imagen": "/images/batido-04.svg"
+  },
+  {
+    "id": 5,
+    "nombre": "Proteína Chocolate",
+    "descripcion": "Ideal tras entrenar: cacao puro, proteína y plátano.",
+    "descripcionLarga": "Ideal tras entrenar: cacao puro, proteína y plátano. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 5.9,
+    "destacado": true,
+    "categoria": "Proteicos",
+    "tamanoMl": 400,
+    "calorias": 310,
+    "ingredientes": [
+      "Cacao puro",
+      "Proteína de suero",
+      "Plátano",
+      "Leche"
+    ],
+    "vegano": false,
+    "sinLactosa": false,
+    "stock": 20,
+    "imagen": "/images/batido-05.svg",
+    "precioOferta": 5.2
+  },
+  {
+    "id": 6,
+    "nombre": "Arándanos y Vainilla",
+    "descripcion": "Antioxidante y suave, con arándanos y un toque de vainilla.",
+    "descripcionLarga": "Antioxidante y suave, con arándanos y un toque de vainilla. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 5.4,
+    "destacado": true,
+    "categoria": "Frutales",
+    "tamanoMl": 500,
+    "calorias": 200,
+    "ingredientes": [
+      "Arándanos",
+      "Vainilla",
+      "Yogur griego"
+    ],
+    "vegano": false,
+    "sinLactosa": false,
+    "stock": 7,
+    "imagen": "/images/batido-06.svg"
+  },
+  {
+    "id": 7,
+    "nombre": "Piña Colada Sin Alcohol",
+    "descripcion": "La piña colada de siempre, sin alcohol y apta para todos.",
+    "descripcionLarga": "La piña colada de siempre, sin alcohol y apta para todos. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 4.9,
+    "destacado": true,
+    "categoria": "Frutales",
+    "tamanoMl": 400,
+    "calorias": 240,
+    "ingredientes": [
+      "Piña",
+      "Coco",
+      "Hielo"
+    ],
+    "vegano": true,
+    "sinLactosa": true,
+    "stock": 14,
+    "imagen": "/images/batido-07.svg"
+  },
+  {
+    "id": 8,
+    "nombre": "Melocotón y Jengibre",
+    "descripcion": "Melocotón dulce con un punto picante de jengibre.",
+    "descripcionLarga": "Melocotón dulce con un punto picante de jengibre. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 4.7,
+    "destacado": false,
+    "categoria": "Frutales",
+    "tamanoMl": 400,
+    "calorias": 170,
+    "ingredientes": [
+      "Melocotón",
+      "Jengibre",
+      "Naranja"
+    ],
+    "vegano": true,
+    "sinLactosa": true,
+    "stock": 21,
+    "imagen": "/images/batido-08.svg"
+  },
+  {
+    "id": 9,
+    "nombre": "Sandía Fresca",
+    "descripcion": "El batido más refrescante del verano con sandía, menta y lima.",
+    "descripcionLarga": "El batido más refrescante del verano con sandía, menta y lima. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 4.2,
+    "destacado": false,
+    "categoria": "Refrescantes",
+    "tamanoMl": 500,
+    "calorias": 110,
+    "ingredientes": [
+      "Sandía",
+      "Menta",
+      "Lima"
+    ],
+    "vegano": true,
+    "sinLactosa": true,
+    "stock": 8,
+    "imagen": "/images/batido-09.svg"
+  },
+  {
+    "id": 10,
+    "nombre": "Menta y Chocolate",
+    "descripcion": "Combinación fresca y golosa con hojas de menta y cacao.",
+    "descripcionLarga": "Combinación fresca y golosa con hojas de menta y cacao. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 5.1,
+    "destacado": false,
+    "categoria": "Refrescantes",
+    "tamanoMl": 400,
+    "calorias": 220,
+    "ingredientes": [
+      "Menta",
+      "Cacao",
+      "Leche de avena"
+    ],
+    "vegano": true,
+    "sinLactosa": true,
+    "stock": 15,
+    "imagen": "/images/batido-10.svg"
+  },
+  {
+    "id": 11,
+    "nombre": "Café Frío Cremoso",
+    "descripcion": "Café frío batido con leche y un chorrito de caramelo.",
+    "descripcionLarga": "Café frío batido con leche y un chorrito de caramelo. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 4.6,
+    "destacado": false,
+    "categoria": "Energéticos",
+    "tamanoMl": 400,
+    "calorias": 190,
+    "ingredientes": [
+      "Café",
+      "Leche",
+      "Hielo",
+      "Caramelo"
+    ],
+    "vegano": false,
+    "sinLactosa": false,
+    "stock": 22,
+    "imagen": "/images/batido-11.svg"
+  },
+  {
+    "id": 12,
+    "nombre": "Açaí Power",
+    "descripcion": "Bol bebible con açaí, frutos rojos y un toque de granola.",
+    "descripcionLarga": "Bol bebible con açaí, frutos rojos y un toque de granola. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 6.5,
+    "destacado": true,
+    "categoria": "Superfoods",
+    "tamanoMl": 500,
+    "calorias": 280,
+    "ingredientes": [
+      "Açaí",
+      "Frutos rojos",
+      "Plátano",
+      "Granola"
+    ],
+    "vegano": true,
+    "sinLactosa": true,
+    "stock": 9,
+    "imagen": "/images/batido-12.svg",
+    "precioOferta": 5.9
+  },
+  {
+    "id": 13,
+    "nombre": "Kiwi y Manzana",
+    "descripcion": "Vitamina C a raudales con kiwi, manzana y lima.",
+    "descripcionLarga": "Vitamina C a raudales con kiwi, manzana y lima. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 4.4,
+    "destacado": false,
+    "categoria": "Detox",
+    "tamanoMl": 400,
+    "calorias": 130,
+    "ingredientes": [
+      "Kiwi",
+      "Manzana verde",
+      "Lima"
+    ],
+    "vegano": true,
+    "sinLactosa": true,
+    "stock": 16,
+    "imagen": "/images/batido-13.svg"
+  },
+  {
+    "id": 14,
+    "nombre": "Zanahoria y Naranja",
+    "descripcion": "Zanahoria, naranja y cúrcuma para una piel radiante.",
+    "descripcionLarga": "Zanahoria, naranja y cúrcuma para una piel radiante. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 4.3,
+    "destacado": false,
+    "categoria": "Detox",
+    "tamanoMl": 400,
+    "calorias": 140,
+    "ingredientes": [
+      "Zanahoria",
+      "Naranja",
+      "Cúrcuma"
+    ],
+    "vegano": true,
+    "sinLactosa": true,
+    "stock": 23,
+    "imagen": "/images/batido-14.svg"
+  },
+  {
+    "id": 15,
+    "nombre": "Cacahuete y Plátano",
+    "descripcion": "Cremoso y proteico con mantequilla de cacahuete.",
+    "descripcionLarga": "Cremoso y proteico con mantequilla de cacahuete. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 5.7,
+    "destacado": false,
+    "categoria": "Proteicos",
+    "tamanoMl": 500,
+    "calorias": 340,
+    "ingredientes": [
+      "Mantequilla de cacahuete",
+      "Plátano",
+      "Leche",
+      "Avena"
+    ],
+    "vegano": false,
+    "sinLactosa": false,
+    "stock": 10,
+    "imagen": "/images/batido-15.svg"
+  },
+  {
+    "id": 16,
+    "nombre": "Frutos Rojos",
+    "descripcion": "Frambuesas, moras y fresas en un batido intenso.",
+    "descripcionLarga": "Frambuesas, moras y fresas en un batido intenso. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 5.3,
+    "destacado": false,
+    "categoria": "Frutales",
+    "tamanoMl": 400,
+    "calorias": 190,
+    "ingredientes": [
+      "Frambuesa",
+      "Mora",
+      "Fresa",
+      "Yogur"
+    ],
+    "vegano": false,
+    "sinLactosa": false,
+    "stock": 17,
+    "imagen": "/images/batido-16.svg"
+  },
+  {
+    "id": 17,
+    "nombre": "Coco y Lima",
+    "descripcion": "Refrescante y ligero con coco y un toque de lima.",
+    "descripcionLarga": "Refrescante y ligero con coco y un toque de lima. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 4.8,
+    "destacado": false,
+    "categoria": "Refrescantes",
+    "tamanoMl": 400,
+    "calorias": 200,
+    "ingredientes": [
+      "Coco",
+      "Lima",
+      "Hielo",
+      "Menta"
+    ],
+    "vegano": true,
+    "sinLactosa": true,
+    "stock": 24,
+    "imagen": "/images/batido-17.svg"
+  },
+  {
+    "id": 18,
+    "nombre": "Superverde Spirulina",
+    "descripcion": "Un chute de nutrientes con espirulina y espinacas.",
+    "descripcionLarga": "Un chute de nutrientes con espirulina y espinacas. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 6.2,
+    "destacado": false,
+    "categoria": "Superfoods",
+    "tamanoMl": 500,
+    "calorias": 150,
+    "ingredientes": [
+      "Espirulina",
+      "Plátano",
+      "Piña",
+      "Espinacas"
+    ],
+    "vegano": true,
+    "sinLactosa": true,
+    "stock": 11,
+    "imagen": "/images/batido-18.svg"
+  },
+  {
+    "id": 19,
+    "nombre": "Tarta de Queso y Fresa",
+    "descripcion": "Un postre en vaso con sabor a tarta de queso y fresa.",
+    "descripcionLarga": "Un postre en vaso con sabor a tarta de queso y fresa. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 6,
+    "destacado": false,
+    "categoria": "Postres",
+    "tamanoMl": 400,
+    "calorias": 380,
+    "ingredientes": [
+      "Queso crema",
+      "Fresa",
+      "Galleta",
+      "Leche"
+    ],
+    "vegano": false,
+    "sinLactosa": false,
+    "stock": 18,
+    "imagen": "/images/batido-19.svg",
+    "precioOferta": 5.4
+  },
+  {
+    "id": 20,
+    "nombre": "Galleta Oreo",
+    "descripcion": "Para los golosos: galletas de chocolate y helado de vainilla.",
+    "descripcionLarga": "Para los golosos: galletas de chocolate y helado de vainilla. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 6.2,
+    "destacado": false,
+    "categoria": "Postres",
+    "tamanoMl": 400,
+    "calorias": 420,
+    "ingredientes": [
+      "Galleta de chocolate",
+      "Helado de vainilla",
+      "Leche"
+    ],
+    "vegano": false,
+    "sinLactosa": false,
+    "stock": 5,
+    "imagen": "/images/batido-20.svg"
+  },
+  {
+    "id": 21,
+    "nombre": "Dátiles y Canela",
+    "descripcion": "Dulce natural a base de dátiles, canela y plátano.",
+    "descripcionLarga": "Dulce natural a base de dátiles, canela y plátano. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 5,
+    "destacado": false,
+    "categoria": "Energéticos",
+    "tamanoMl": 500,
+    "calorias": 250,
+    "ingredientes": [
+      "Dátiles",
+      "Leche de avena",
+      "Canela",
+      "Plátano"
+    ],
+    "vegano": true,
+    "sinLactosa": true,
+    "stock": 12,
+    "imagen": "/images/batido-21.svg"
+  },
+  {
+    "id": 22,
+    "nombre": "Pera y Jengibre",
+    "descripcion": "Pera jugosa, apio y jengibre para depurar.",
+    "descripcionLarga": "Pera jugosa, apio y jengibre para depurar. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 4.5,
+    "destacado": false,
+    "categoria": "Detox",
+    "tamanoMl": 400,
+    "calorias": 125,
+    "ingredientes": [
+      "Pera",
+      "Jengibre",
+      "Limón",
+      "Apio"
+    ],
+    "vegano": true,
+    "sinLactosa": true,
+    "stock": 19,
+    "imagen": "/images/batido-22.svg"
+  },
+  {
+    "id": 23,
+    "nombre": "Maracuyá Sunrise",
+    "descripcion": "Degradado de maracuyá y naranja con un toque de granadina.",
+    "descripcionLarga": "Degradado de maracuyá y naranja con un toque de granadina. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 5.2,
+    "destacado": false,
+    "categoria": "Frutales",
+    "tamanoMl": 400,
+    "calorias": 185,
+    "ingredientes": [
+      "Maracuyá",
+      "Naranja",
+      "Granadina"
+    ],
+    "vegano": true,
+    "sinLactosa": true,
+    "stock": 6,
+    "imagen": "/images/batido-23.svg"
+  },
+  {
+    "id": 24,
+    "nombre": "Matcha Latte",
+    "descripcion": "Matcha ceremonial con leche de avena, frío y espumoso.",
+    "descripcionLarga": "Matcha ceremonial con leche de avena, frío y espumoso. Preparado al momento con ingredientes naturales, sin conservantes ni colorantes artificiales.",
+    "precio": 5.8,
+    "destacado": false,
+    "categoria": "Superfoods",
+    "tamanoMl": 500,
+    "calorias": 160,
+    "ingredientes": [
+      "Té matcha",
+      "Leche de avena",
+      "Miel de agave"
+    ],
+    "vegano": true,
+    "sinLactosa": true,
+    "stock": 13,
+    "imagen": "/images/batido-24.svg"
+  }
+]

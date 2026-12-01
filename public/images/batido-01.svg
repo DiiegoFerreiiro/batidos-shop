@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Fresa Cremosa">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc2d1"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<linearGradient id="dr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc2d1"/><stop offset="1" stop-color="#ff6b8b"/></linearGradient></defs>
+<rect width="400" height="400" fill="url(#bg)"/>
+<circle cx="320" cy="80" r="60" fill="#ff6b8b" opacity=".18"/><circle cx="70" cy="320" r="80" fill="#ff6b8b" opacity=".12"/>
+<path d="M175 40l20 70" stroke="#fff" stroke-width="12" stroke-linecap="round"/><path d="M175 40l20 70" stroke="#ff6b8b" stroke-width="6" stroke-linecap="round"/>
+<path d="M105 105h190l-24 235a24 24 0 0 1-24 22h-94a24 24 0 0 1-24-22z" fill="#ffffff" opacity=".55" stroke="#fff" stroke-width="4"/>
+<path d="M114 140h172l-20 198a16 16 0 0 1-16 14h-100a16 16 0 0 1-16-14z" fill="url(#dr)"/>
+<ellipse cx="200" cy="140" rx="86" ry="12" fill="#ffc2d1"/>
+<ellipse cx="200" cy="108" rx="98" ry="14" fill="#fff" opacity=".9"/>
+<path d="M140 190q10-12 20 0M240 210q10-12 20 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".7"/>
+</svg>
