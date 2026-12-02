@@ -52,3 +52,8 @@ h1, h2, h3 { line-height: 1.2; }
 .nav a.active { border-bottom-color: var(--pink); }
 .badge { background: var(--pink); color: #fff; border-radius: 999px; padding: 0 .5rem; margin-left: .35rem; font-size: .8rem; }
 .menu-toggle { display: none; background: none; border: 0; font-size: 1.8rem; cursor: pointer; }
+
+/* Footer */
+.footer { background: var(--ink); color: #fff; padding: 1.5rem 0; margin-top: 2rem; }
+.footer a { color: #ffc2d1; }
+.footer-inner p { margin: .2rem 0; }
