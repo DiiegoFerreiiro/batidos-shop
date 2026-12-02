@@ -1,3 +1,13 @@
+import { Route, Routes } from 'react-router-dom';
+
 export default function App() {
-  return <h1>Batido Bar</h1>;
+  return (
+    <>
+      <main>
+        <Routes>
+          <Route path="/" element={<h1>Inicio</h1>} />
+        </Routes>
+      </main>
+    </>
+  );
 }
