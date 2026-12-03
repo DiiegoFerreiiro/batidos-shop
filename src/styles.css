@@ -74,3 +74,9 @@ h1, h2, h3 { line-height: 1.2; }
 .price { font-weight: 800; font-size: 1.1rem; }
 .price-old { text-decoration: line-through; color: var(--muted); font-weight: 400; margin-right: .4rem; font-size: .9rem; }
 .price-offer { color: var(--green); }
+
+/* Hero */
+.hero { background: linear-gradient(135deg, #ffd1dc, #ffe9b8 60%, #d6f5c9); padding: 4rem 0; }
+.hero-inner > div { max-width: 760px; }
+.hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); margin: 0 0 1rem; }
+.hero p { font-size: 1.15rem; margin-bottom: 1.5rem; }
