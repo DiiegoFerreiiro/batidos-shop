@@ -89,3 +89,6 @@ h1, h2, h3 { line-height: 1.2; }
 
 .pagination { display: flex; gap: .4rem; flex-wrap: wrap; justify-content: center; margin: 1.25rem 0; }
 .empty { text-align: center; padding: 2rem; color: var(--muted); font-size: 1.1rem; }
+
+.search { display: flex; gap: .5rem; flex-wrap: wrap; margin: 1rem 0; }
+.search input { flex: 1 1 240px; padding: .65rem 1rem; border: 2px solid var(--line); border-radius: 999px; font: inherit; }
