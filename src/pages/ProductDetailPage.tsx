@@ -1,10 +1,14 @@
+import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { getProductById } from '../data/products';
+import { useCart } from '../context/CartContext';
 import PriceTag from '../components/PriceTag';
 
 export default function ProductDetailPage() {
   const { id } = useParams();
   const product = getProductById(Number(id));
+  const { addItem, items } = useCart();
+  const [added, setAdded] = useState(false);
 
   if (!product) {
     return (
@@ -14,6 +18,15 @@ export default function ProductDetailPage() {
       </section>
     );
   }
+
+  const enCarrito = items.find((i) => i.productId === product.id)?.cantidad ?? 0;
+  const agotado = enCarrito >= product.stock;
+
+  const onAdd = () => {
+    addItem(product.id);
+    setAdded(true);
+    window.setTimeout(() => setAdded(false), 1800);
+  };
 
   return (
     <section className="container section">
@@ -34,6 +47,16 @@ export default function ProductDetailPage() {
             <dt>Sin lactosa</dt><dd>{product.sinLactosa ? 'Sí' : 'No'}</dd>
             <dt>Disponibles</dt><dd>{product.stock} uds.</dd>
           </dl>
+
+          <button className="btn" onClick={onAdd} disabled={agotado}>
+            {agotado ? 'Máximo en el carrito' : 'Añadir al carrito'}
+          </button>
+          {added && <span className="ok" role="status"> ✓ Añadido al carrito</span>}
+          {enCarrito > 0 && (
+            <p className="muted">
+              Tienes {enCarrito} en el carrito. <Link to="/carrito">Ir al carrito</Link>
+            </p>
+          )}
         </div>
       </div>
     </section>
