@@ -118,3 +118,5 @@ h1, h2, h3 { line-height: 1.2; }
 .cart-subtotal { font-weight: 800; min-width: 5rem; text-align: right; }
 .cart-summary { margin-top: 1.5rem; text-align: right; }
 .total { font-size: 1.6rem; font-weight: 800; margin: .25rem 0 1rem; }
+.qty { display: flex; align-items: center; gap: .5rem; }
+.qty span { min-width: 1.5rem; text-align: center; font-weight: 700; }
