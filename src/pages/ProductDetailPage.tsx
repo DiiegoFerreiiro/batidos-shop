@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { getProductById } from '../data/products';
+import { getProductById, descuento } from '../data/products';
 import { useCart } from '../context/CartContext';
 import PriceTag from '../components/PriceTag';
+import { formatEUR } from '../utils';
 
 export default function ProductDetailPage() {
   const { id } = useParams();
@@ -37,6 +38,11 @@ export default function ProductDetailPage() {
           <span className="tag">{product.categoria}</span>
           <h1>{product.nombre}</h1>
           <p className="detail-price"><PriceTag product={product} /></p>
+          {product.precioOferta !== undefined && (
+            <p className="ok">
+              Ahorras {formatEUR(product.precio - product.precioOferta)} ({descuento(product)}%)
+            </p>
+          )}
           <p>{product.descripcionLarga}</p>
 
           <dl className="specs">

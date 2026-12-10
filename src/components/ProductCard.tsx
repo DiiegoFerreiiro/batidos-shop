@@ -2,13 +2,14 @@ import { Link } from 'react-router-dom';
 import type { Product } from '../types';
 import { useCart } from '../context/CartContext';
 import PriceTag from './PriceTag';
+import { descuento } from '../data/products';
 
 export default function ProductCard({ product }: { product: Product }) {
   const { addItem } = useCart();
   return (
     <article className="card">
       <Link to={`/productos/${product.id}`} className="card-img">
-        {product.precioOferta !== undefined && <span className="ribbon">Oferta</span>}
+        {product.precioOferta !== undefined && <span className="ribbon">-{descuento(product)}%</span>}
         <img src={product.imagen} alt={product.nombre} loading="lazy" />
       </Link>
       <div className="card-body">
