@@ -5,19 +5,22 @@ import ProductCard from '../components/ProductCard';
 import Pagination from '../components/Pagination';
 
 const PAGE_SIZE = 8;
+const categorias = Array.from(new Set(products.map((p) => p.categoria)));
 
 export default function ProductsPage() {
   const [input, setInput] = useState('');
   const [query, setQuery] = useState('');
+  const [categoria, setCategoria] = useState('');
   const [page, setPage] = useState(1);
 
   const filtered = useMemo(() => {
     const q = normalize(query.trim());
-    if (!q) return products;
     return products.filter(
-      (p) => normalize(p.nombre).includes(q) || normalize(p.descripcion).includes(q),
+      (p) =>
+        (categoria === '' || p.categoria === categoria) &&
+        (!q || normalize(p.nombre).includes(q) || normalize(p.descripcion).includes(q)),
     );
-  }, [query]);
+  }, [query, categoria]);
 
   const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const current = Math.min(page, totalPages);
@@ -31,6 +34,7 @@ export default function ProductsPage() {
   const onClear = () => {
     setInput('');
     setQuery('');
+    setCategoria('');
     setPage(1);
   };
   const changePage = (p: number) => {
@@ -49,8 +53,21 @@ export default function ProductsPage() {
           placeholder="Buscar por nombre o descripción…"
           aria-label="Buscar batidos"
         />
+        <select
+          value={categoria}
+          onChange={(e) => {
+            setCategoria(e.target.value);
+            setPage(1);
+          }}
+          aria-label="Filtrar por categoría"
+        >
+          <option value="">Todas las categorías</option>
+          {categorias.map((c) => (
+            <option key={c} value={c}>{c}</option>
+          ))}
+        </select>
         <button type="submit" className="btn">Buscar</button>
-        {query && (
+        {(query || categoria) && (
           <button type="button" className="btn btn-ghost" onClick={onClear}>
             Limpiar
           </button>

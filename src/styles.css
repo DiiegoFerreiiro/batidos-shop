@@ -194,3 +194,5 @@ h1, h2, h3 { line-height: 1.2; }
 /* Botón de modo oscuro */
 .theme-toggle { background: none; border: 2px solid var(--line); border-radius: 999px; width: 2.4rem; height: 2.4rem; font-size: 1.1rem; cursor: pointer; line-height: 1; }
 .theme-toggle:hover { background: var(--tag-bg); }
+
+.search select { padding: .65rem 1rem; border: 2px solid var(--line); border-radius: 999px; font: inherit; background: var(--card); color: var(--ink); }
