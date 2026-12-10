@@ -196,3 +196,6 @@ h1, h2, h3 { line-height: 1.2; }
 .theme-toggle:hover { background: var(--tag-bg); }
 
 .search select { padding: .65rem 1rem; border: 2px solid var(--line); border-radius: 999px; font: inherit; background: var(--card); color: var(--ink); }
+
+/* Productos relacionados */
+.related { margin-top: 3rem; }

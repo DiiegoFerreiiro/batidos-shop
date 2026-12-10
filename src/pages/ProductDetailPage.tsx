@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { getProductById, descuento } from '../data/products';
+import { products, getProductById, descuento } from '../data/products';
 import { useCart } from '../context/CartContext';
 import PriceTag from '../components/PriceTag';
+import ProductCard from '../components/ProductCard';
 import { formatEUR } from '../utils';
 
 export default function ProductDetailPage() {
@@ -19,6 +20,10 @@ export default function ProductDetailPage() {
       </section>
     );
   }
+
+  const relacionados = products
+    .filter((p) => p.categoria === product.categoria && p.id !== product.id)
+    .slice(0, 4);
 
   const enCarrito = items.find((i) => i.productId === product.id)?.cantidad ?? 0;
   const agotado = enCarrito >= product.stock;
@@ -65,6 +70,17 @@ export default function ProductDetailPage() {
           )}
         </div>
       </div>
+
+      {relacionados.length > 0 && (
+        <section className="related">
+          <h2>Más batidos de {product.categoria}</h2>
+          <div className="grid">
+            {relacionados.map((p) => (
+              <ProductCard key={p.id} product={p} />
+            ))}
+          </div>
+        </section>
+      )}
     </section>
   );
 }
