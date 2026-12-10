@@ -4,13 +4,13 @@ Aplicación web de venta de batidos naturales hecha con **React + TypeScript** (
 
 ## Funcionalidades
 
-- **Página principal**: descripción de la tienda, mapa, teléfono, redes sociales y 8 batidos destacados.
+- **Página principal**: descripción de la tienda, mapa, teléfono, redes sociales y 8 batidos destacados (atributo booleano `destacado` en el JSON).
 - **Productos**: listado paginado (8 por página, enlaces arriba y abajo) y buscador por texto en nombre o descripción (se ejecuta al pulsar *Buscar*; ignora mayúsculas y tildes).
 - **Detalle de producto**: imagen, precio (y precio de oferta), título, descripción, tamaño, calorías, ingredientes, vegano, sin lactosa, stock y botón *Añadir al carrito*.
 - **Carrito**: listado, aumentar/disminuir cantidad, eliminar un producto (con confirmación), vaciar carrito (con confirmación) y precio total. El carrito se guarda en `localStorage`.
-- **Diseño responsive** con CSS propio: ordenador, tablet y móvil.
+- **Diseño responsive** con CSS propio (Flexbox + CSS Grid): ordenador, tablet y móvil.
 - **Modo oscuro**: automático según el sistema operativo y con botón manual en la cabecera (la elección se guarda en `localStorage`).
-- **Filtro por categoría** en la página de productos.
+- **Filtro por categoría y ordenación** (por precio o nombre) en la página de productos, combinables con el buscador.
 
 ## Tecnologías
 
@@ -33,10 +33,10 @@ Aplicación web de venta de batidos naturales hecha con **React + TypeScript** (
 
 ```bash
 # 1. Clonar el repositorio (necesitas acceso al repositorio privado)
-git clone https://github.com/<USUARIO>/<REPOSITORIO>.git
+git clone https://github.com/diegof192006/batidos-shop.git
 
 # 2. Entrar en la carpeta del proyecto
-cd <REPOSITORIO>
+cd batidos-shop
 
 # 3. Instalar las dependencias (crea la carpeta node_modules)
 npm install
@@ -45,9 +45,11 @@ npm install
 npm run dev
 ```
 
-Abre en el navegador la dirección que muestre la terminal (<http://localhost:5173>). Para detener el servidor pulsa `Ctrl + C`.
+Abre en el navegador la dirección que muestre la terminal (normalmente <http://localhost:5173>). Para detener el servidor pulsa `Ctrl + C`.
 
 No se necesita configurar variables de entorno, base de datos ni ningún servidor adicional: los datos están en un fichero JSON dentro del proyecto.
+
+> **Windows (PowerShell):** si `npm` da el error "la ejecución de scripts está deshabilitada", ejecuta una vez `Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned` o usa `npm.cmd` en lugar de `npm`.
 
 ### Otros comandos
 
@@ -62,32 +64,11 @@ No se necesita configurar variables de entorno, base de datos ni ningún servido
 ```
 ├── public/images/        # Imágenes de los productos (SVG)
 ├── src/
-│   ├── components/       # Header, Footer, ProductCard, Pagination, ConfirmDialog, PriceTag
+│   ├── components/       # Header, Footer, ProductCard, Pagination, ConfirmDialog, PriceTag, ThemeToggle
 │   ├── context/          # CartContext (estado global del carrito)
 │   ├── data/products.json# Datos de los productos
 │   ├── data/products.ts  # Acceso tipado a los datos
 │   ├── pages/            # Home, Products, ProductDetail, Cart, NotFound
 │   ├── types/            # Interfaces TypeScript
 │   ├── styles.css        # Estilos
-│   └── main.tsx          # Punto de entrada
-└── index.html
-```
-
-## Datos de los productos
-
-Los productos están en `src/data/products.json`. Cada producto tiene:
-
-| Campo                          | Descripción                                   |
-| ------------------------------ | --------------------------------------------- |
-| `id`                           | Identificador único                           |
-| `nombre`, `descripcion`, `descripcionLarga` | Textos                           |
-| `precio`, `precioOferta`       | Precio normal y (opcional) precio de oferta   |
-| `destacado`                    | `true` si aparece en la página principal      |
-| `categoria`                    | Frutales, Detox, Proteicos…                   |
-| `tamanoMl`, `calorias`         | Datos nutricionales                           |
-| `ingredientes`                 | Lista de ingredientes                         |
-| `vegano`, `sinLactosa`         | Booleanos                                     |
-| `stock`                        | Unidades disponibles (límite en el carrito)   |
-| `imagen`                       | Ruta de la imagen dentro de `public/images/`  |
-
-Para añadir un batido, añade un objeto al JSON y su imagen a `public/images/`.             |
+│   └── main.tsx          # Punto
