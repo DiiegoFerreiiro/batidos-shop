@@ -1,5 +1,5 @@
 import { useMemo, useState, type FormEvent } from 'react';
-import { products } from '../data/products';
+import { products, precioFinal } from '../data/products';
 import { normalize } from '../utils';
 import ProductCard from '../components/ProductCard';
 import Pagination from '../components/Pagination';
@@ -11,16 +11,21 @@ export default function ProductsPage() {
   const [input, setInput] = useState('');
   const [query, setQuery] = useState('');
   const [categoria, setCategoria] = useState('');
+  const [orden, setOrden] = useState('defecto');
   const [page, setPage] = useState(1);
 
   const filtered = useMemo(() => {
     const q = normalize(query.trim());
-    return products.filter(
+    const lista = products.filter(
       (p) =>
         (categoria === '' || p.categoria === categoria) &&
         (!q || normalize(p.nombre).includes(q) || normalize(p.descripcion).includes(q)),
     );
-  }, [query, categoria]);
+    if (orden === 'precio-asc') lista.sort((a, b) => precioFinal(a) - precioFinal(b));
+    if (orden === 'precio-desc') lista.sort((a, b) => precioFinal(b) - precioFinal(a));
+    if (orden === 'nombre') lista.sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
+    return lista;
+  }, [query, categoria, orden]);
 
   const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const current = Math.min(page, totalPages);
@@ -35,6 +40,7 @@ export default function ProductsPage() {
     setInput('');
     setQuery('');
     setCategoria('');
+    setOrden('defecto');
     setPage(1);
   };
   const changePage = (p: number) => {
@@ -66,8 +72,21 @@ export default function ProductsPage() {
             <option key={c} value={c}>{c}</option>
           ))}
         </select>
+        <select
+          value={orden}
+          onChange={(e) => {
+            setOrden(e.target.value);
+            setPage(1);
+          }}
+          aria-label="Ordenar productos"
+        >
+          <option value="defecto">Orden por defecto</option>
+          <option value="precio-asc">Precio: de menor a mayor</option>
+          <option value="precio-desc">Precio: de mayor a menor</option>
+          <option value="nombre">Nombre (A-Z)</option>
+        </select>
         <button type="submit" className="btn">Buscar</button>
-        {(query || categoria) && (
+        {(query || categoria || orden !== 'defecto') && (
           <button type="button" className="btn btn-ghost" onClick={onClear}>
             Limpiar
           </button>
