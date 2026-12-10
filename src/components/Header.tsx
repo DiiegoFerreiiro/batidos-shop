@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
+import ThemeToggle from './ThemeToggle';
 
 export default function Header() {
   const { totalUnidades } = useCart();
@@ -28,6 +29,7 @@ export default function Header() {
             Carrito
             {totalUnidades > 0 && <span className="badge">{totalUnidades}</span>}
           </NavLink>
+          <ThemeToggle />
         </nav>
       </div>
     </header>
