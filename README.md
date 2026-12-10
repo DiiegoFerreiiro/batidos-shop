@@ -10,6 +10,7 @@ Aplicación web de venta de batidos naturales hecha con **React + TypeScript** (
 - **Carrito**: listado, aumentar/disminuir cantidad, eliminar un producto (con confirmación), vaciar carrito (con confirmación) y precio total. El carrito se guarda en `localStorage`.
 - **Diseño responsive** con CSS propio: ordenador, tablet y móvil.
 - **Modo oscuro**: automático según el sistema operativo y con botón manual en la cabecera (la elección se guarda en `localStorage`).
+- **Filtro por categoría** en la página de productos.
 
 ## Tecnologías
 
